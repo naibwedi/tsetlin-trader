@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T21:29:15.864226+00:00",
+  "generated_at": "2026-12-03T10:13:33.236274+00:00",
   "trial": {
     "protocol_weeks": 26,
     "completed_weeks": 7,
@@ -10,16 +10,16 @@
     "safety_incidents": 0
   },
   "account": {
-    "equity": 98861.47,
+    "equity": 98695.39,
     "cash": 74885.47,
     "positions": {
-      "SPY": 23976.0
+      "SPY": 23809.92
     },
     "open_orders": []
   },
   "risk": {
     "halted": false,
-    "current_drawdown_pct": 1.4694,
+    "current_drawdown_pct": 1.6349,
     "max_drawdown_pct": 15.0,
     "position_fraction_pct": 25.0
   },
@@ -211,6 +211,10 @@
     {
       "at": "2026-12-01",
       "equity": 98861.47
+    },
+    {
+      "at": "2026-12-03",
+      "equity": 98695.39
     }
   ],
   "alert": null
