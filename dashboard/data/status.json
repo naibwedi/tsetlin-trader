@@ -1,38 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T08:46:39.937211+00:00",
+  "generated_at": "2026-12-11T08:16:03.167899+00:00",
   "trial": {
     "protocol_weeks": 26,
-    "completed_weeks": 7,
+    "completed_weeks": 8,
     "status": "collecting_evidence",
     "starting_equity": 99994.29,
-    "total_confirmed_fills": 8,
+    "total_confirmed_fills": 10,
     "safety_incidents": 0
   },
   "account": {
-    "equity": 98190.68,
-    "cash": 74885.47,
+    "equity": 98160.83,
+    "cash": 81966.79,
     "positions": {
-      "SPY": 23305.21
+      "SPY": 7909.89,
+      "TLT": 8284.14
     },
     "open_orders": []
   },
   "risk": {
     "halted": false,
-    "current_drawdown_pct": 2.1379,
+    "current_drawdown_pct": 2.1677,
     "max_drawdown_pct": 15.0,
     "position_fraction_pct": 25.0
   },
   "latest_cycle": {
     "signal": "blend",
-    "signal_as_of": "2026-11-11",
+    "signal_as_of": "2026-12-09",
     "status": "reconciled",
-    "confirmed_fills": 0,
+    "confirmed_fills": 2,
     "rejected_orders": 0,
     "sleeves": [
       {
         "name": "Trend",
-        "target": "SPY"
+        "target": "cash"
       },
       {
         "name": "Momentum",
@@ -40,7 +41,7 @@
       },
       {
         "name": "Defensive",
-        "target": "SPY"
+        "target": "TLT"
       }
     ]
   },
@@ -235,6 +236,10 @@
     {
       "at": "2026-12-10",
       "equity": 98190.68
+    },
+    {
+      "at": "2026-12-11",
+      "equity": 98160.83
     }
   ],
   "alert": null
